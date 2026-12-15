@@ -20,6 +20,7 @@
  * 数据源：iPhone Core Location 经 BLE 下发（本板**无** LC76G GNSS）。
  *   未连接 / 无定位 / 数据过期时，速度页显示无效状态（不伪造旧值）。
  */
+#include "ble_icarpro.h"
 #include <Arduino.h>
 #include <SD_MMC.h>
 #include <nvs.h>
